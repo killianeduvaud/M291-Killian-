@@ -1,0 +1,345 @@
+{
+  "app": "Devisexpress",
+  "devise": "CHF",
+  "tauxTva": 8.1,
+  "categories": ["Peinture intérieure", "Façade", "Préparation", "Forfaits"],
+  "modeles": [
+    {
+      "id": "classique",
+      "nom": "Classique",
+      "description": "Vendeur et client côte à côte, tableau détaillé avec TVA par ligne."
+    },
+    {
+      "id": "lettre",
+      "nom": "Lettre",
+      "description": "Style courrier : responsables du projet, introduction et prestations par catégorie."
+    },
+    {
+      "id": "travaux",
+      "nom": "Travaux",
+      "description": "Tableau par lots, TVA par ligne, début et durée des travaux."
+    }
+  ],
+  "prestations": [
+    {
+      "id": 1,
+      "nom": "Peinture des murs (2 couches)",
+      "categorie": "Peinture intérieure",
+      "description": "Application de deux couches de dispersion mate lavable sur murs préparés.",
+      "prix": 18,
+      "unite": "m²",
+      "populaire": true,
+      "motsCles": ["mur", "dispersion", "mat", "intérieur"]
+    },
+    {
+      "id": 2,
+      "nom": "Peinture des plafonds (2 couches)",
+      "categorie": "Peinture intérieure",
+      "description": "Deux couches de peinture blanche anti-traces pour plafonds, travail sur échelle.",
+      "prix": 22,
+      "unite": "m²",
+      "populaire": true,
+      "motsCles": ["plafond", "blanc", "intérieur"]
+    },
+    {
+      "id": 3,
+      "nom": "Laquage de porte intérieure",
+      "categorie": "Peinture intérieure",
+      "description": "Ponçage léger, sous-couche et laque satinée sur les deux faces et l'encadrement.",
+      "prix": 120,
+      "unite": "pièce",
+      "populaire": false,
+      "motsCles": ["porte", "laque", "boiserie", "satiné"]
+    },
+    {
+      "id": 4,
+      "nom": "Peinture de radiateur",
+      "categorie": "Peinture intérieure",
+      "description": "Dégraissage, antirouille si nécessaire et laque spéciale haute température.",
+      "prix": 85,
+      "unite": "pièce",
+      "populaire": false,
+      "motsCles": ["radiateur", "chauffage", "laque", "métal"]
+    },
+    {
+      "id": 5,
+      "nom": "Laquage des plinthes",
+      "categorie": "Peinture intérieure",
+      "description": "Masquage du sol et application d'une laque satinée résistante aux chocs.",
+      "prix": 12,
+      "unite": "ml",
+      "populaire": false,
+      "motsCles": ["plinthe", "laque", "bas de mur"]
+    },
+    {
+      "id": 6,
+      "nom": "Peinture de cage d'escalier",
+      "categorie": "Peinture intérieure",
+      "description": "Murs et plafonds de la cage d'escalier, échafaudage d'escalier compris.",
+      "prix": 28,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["escalier", "immeuble", "parties communes"]
+    },
+    {
+      "id": 7,
+      "nom": "Peinture salle de bain anti-humidité",
+      "categorie": "Peinture intérieure",
+      "description": "Peinture fongicide spéciale pièces humides, résistante à la vapeur et aux moisissures.",
+      "prix": 26,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["salle de bain", "humidité", "moisissure", "cuisine"]
+    },
+    {
+      "id": 8,
+      "nom": "Pose de papier peint",
+      "categorie": "Peinture intérieure",
+      "description": "Encollage et pose de papier peint intissé, raccords de motifs compris (papier non fourni).",
+      "prix": 32,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["papier peint", "tapisserie", "intissé"]
+    },
+    {
+      "id": 9,
+      "nom": "Crépi décoratif intérieur",
+      "categorie": "Peinture intérieure",
+      "description": "Application d'un crépi fin à la taloche pour un rendu structuré et chaleureux.",
+      "prix": 38,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["crépi", "structure", "décoratif", "taloche"]
+    },
+    {
+      "id": 10,
+      "nom": "Nettoyage de façade haute pression",
+      "categorie": "Façade",
+      "description": "Lavage à l'eau sous pression pour retirer saletés, pollution et parties non adhérentes.",
+      "prix": 9,
+      "unite": "m²",
+      "populaire": true,
+      "motsCles": ["nettoyage", "karcher", "haute pression", "extérieur"]
+    },
+    {
+      "id": 11,
+      "nom": "Peinture de façade minérale",
+      "categorie": "Façade",
+      "description": "Deux couches de peinture minérale respirante, idéale pour les crépis anciens.",
+      "prix": 35,
+      "unite": "m²",
+      "populaire": true,
+      "motsCles": ["façade", "minérale", "crépi", "extérieur"]
+    },
+    {
+      "id": 12,
+      "nom": "Peinture de façade silicone",
+      "categorie": "Façade",
+      "description": "Deux couches de peinture silicone déperlante, très résistante aux intempéries.",
+      "prix": 42,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["façade", "silicone", "déperlant", "extérieur"]
+    },
+    {
+      "id": 13,
+      "nom": "Traitement anti-mousse",
+      "categorie": "Façade",
+      "description": "Pulvérisation d'un produit curatif contre mousses, lichens et algues vertes.",
+      "prix": 7,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["mousse", "algues", "lichen", "traitement"]
+    },
+    {
+      "id": 14,
+      "nom": "Peinture de volets en bois",
+      "categorie": "Façade",
+      "description": "Démontage, ponçage, sous-couche et deux couches de peinture microporeuse par volet.",
+      "prix": 180,
+      "unite": "pièce",
+      "populaire": true,
+      "motsCles": ["volet", "bois", "fenêtre", "extérieur"]
+    },
+    {
+      "id": 15,
+      "nom": "Lasure d'avant-toit",
+      "categorie": "Façade",
+      "description": "Ponçage et deux couches de lasure protectrice sur le bois des avant-toits.",
+      "prix": 30,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["avant-toit", "lasure", "bois", "toiture"]
+    },
+    {
+      "id": 16,
+      "nom": "Peinture de garde-corps métallique",
+      "categorie": "Façade",
+      "description": "Brossage de la rouille, antirouille et laque pour balcons et rampes en métal.",
+      "prix": 45,
+      "unite": "ml",
+      "populaire": false,
+      "motsCles": ["balcon", "garde-corps", "métal", "rouille"]
+    },
+    {
+      "id": 17,
+      "nom": "Montage d'échafaudage",
+      "categorie": "Façade",
+      "description": "Location, montage et démontage d'un échafaudage de façade conforme SUVA.",
+      "prix": 14,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["échafaudage", "hauteur", "sécurité"]
+    },
+    {
+      "id": 18,
+      "nom": "Protection des sols et du mobilier",
+      "categorie": "Préparation",
+      "description": "Bâches, cartons de protection et rubans de masquage pour une pièce complète.",
+      "prix": 60,
+      "unite": "pièce",
+      "populaire": true,
+      "motsCles": ["protection", "bâche", "meubles", "sol"]
+    },
+    {
+      "id": 19,
+      "nom": "Lessivage des murs et plafonds",
+      "categorie": "Préparation",
+      "description": "Nettoyage au détergent pour enlever graisse et nicotine avant peinture.",
+      "prix": 5,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["lessivage", "nettoyage", "graisse", "nicotine"]
+    },
+    {
+      "id": 20,
+      "nom": "Décollage d'ancien papier peint",
+      "categorie": "Préparation",
+      "description": "Décollage à la vapeur et grattage des anciens revêtements muraux.",
+      "prix": 10,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["papier peint", "décollage", "vapeur"]
+    },
+    {
+      "id": 21,
+      "nom": "Rebouchage de fissures",
+      "categorie": "Préparation",
+      "description": "Ouverture, rebouchage à l'enduit et ponçage des fissures et petits trous.",
+      "prix": 14,
+      "unite": "ml",
+      "populaire": true,
+      "motsCles": ["fissure", "trou", "enduit", "rebouchage"]
+    },
+    {
+      "id": 22,
+      "nom": "Enduit de lissage",
+      "categorie": "Préparation",
+      "description": "Enduit fin en deux passes pour obtenir un mur parfaitement lisse.",
+      "prix": 16,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["enduit", "lissage", "mur lisse"]
+    },
+    {
+      "id": 23,
+      "nom": "Ponçage des murs",
+      "categorie": "Préparation",
+      "description": "Ponçage mécanique avec aspiration intégrée pour limiter la poussière.",
+      "prix": 6,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["ponçage", "poussière", "mur"]
+    },
+    {
+      "id": 24,
+      "nom": "Couche de fond (impression)",
+      "categorie": "Préparation",
+      "description": "Primaire d'accrochage pour fixer le support et uniformiser l'absorption.",
+      "prix": 7,
+      "unite": "m²",
+      "populaire": false,
+      "motsCles": ["fond", "primaire", "impression", "accrochage"]
+    },
+    {
+      "id": 25,
+      "nom": "Masquage de fenêtre",
+      "categorie": "Préparation",
+      "description": "Protection des vitres, cadres et joints avant travaux de peinture.",
+      "prix": 25,
+      "unite": "pièce",
+      "populaire": false,
+      "motsCles": ["masquage", "fenêtre", "vitre", "protection"]
+    },
+    {
+      "id": 26,
+      "nom": "Forfait chambre (jusqu'à 12 m²)",
+      "categorie": "Forfaits",
+      "description": "Murs, plafond et plinthes d'une chambre, préparation et protection comprises.",
+      "prix": 950,
+      "unite": "forfait",
+      "populaire": true,
+      "motsCles": ["chambre", "pièce", "forfait"]
+    },
+    {
+      "id": 27,
+      "nom": "Forfait salon (jusqu'à 30 m²)",
+      "categorie": "Forfaits",
+      "description": "Murs, plafond et plinthes d'un salon, préparation et protection comprises.",
+      "prix": 1900,
+      "unite": "forfait",
+      "populaire": false,
+      "motsCles": ["salon", "séjour", "pièce", "forfait"]
+    },
+    {
+      "id": 28,
+      "nom": "Forfait appartement 3,5 pièces",
+      "categorie": "Forfaits",
+      "description": "Rafraîchissement complet d'un 3,5 pièces : murs, plafonds, portes et plinthes.",
+      "prix": 5400,
+      "unite": "forfait",
+      "populaire": true,
+      "motsCles": ["appartement", "logement", "complet", "forfait"]
+    },
+    {
+      "id": 29,
+      "nom": "Forfait remise en état (état des lieux)",
+      "categorie": "Forfaits",
+      "description": "Retouches et rebouchage des trous de chevilles avant la remise des clés.",
+      "prix": 450,
+      "unite": "forfait",
+      "populaire": false,
+      "motsCles": ["état des lieux", "déménagement", "retouches", "chevilles"]
+    },
+    {
+      "id": 30,
+      "nom": "Forfait déplacement",
+      "categorie": "Forfaits",
+      "description": "Trajet aller-retour avec le véhicule et le matériel, dans un rayon de 30 km.",
+      "prix": 60,
+      "unite": "forfait",
+      "populaire": false,
+      "motsCles": ["déplacement", "trajet", "véhicule"]
+    },
+    {
+      "id": 31,
+      "nom": "Forfait évacuation des déchets",
+      "categorie": "Forfaits",
+      "description": "Tri et évacuation des pots, bâches et gravats à la déchetterie.",
+      "prix": 120,
+      "unite": "forfait",
+      "populaire": false,
+      "motsCles": ["déchets", "déchetterie", "évacuation"]
+    },
+    {
+      "id": 32,
+      "nom": "Forfait nettoyage de fin de chantier",
+      "categorie": "Forfaits",
+      "description": "Nettoyage des sols, vitres et poignées pour rendre les lieux prêts à habiter.",
+      "prix": 250,
+      "unite": "forfait",
+      "populaire": false,
+      "motsCles": ["nettoyage", "fin de chantier", "propreté"]
+    }
+  ]
+}
