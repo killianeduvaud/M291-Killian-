@@ -286,6 +286,38 @@
 				flex-direction: column;
 			}
 		}
+
+		.cartes-grille {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+			gap: 16px;
+		}
+
+		.carte {
+			padding: 20px;
+			background: var(--surface);
+			border: 1px solid var(--line);
+		}
+
+		.carte h3 {
+			margin: 0 0 8px;
+			font-size: 1.15rem;
+			font-weight: 400;
+		}
+
+		.carte .categorie,
+		.carte .prix,
+		.etat-chargement,
+		.etat-vide {
+			color: var(--muted);
+			font-family: Arial, sans-serif;
+			font-size: 0.9rem;
+		}
+
+		.etat-erreur {
+			color: var(--accent-dark);
+			font-family: Arial, sans-serif;
+		}
 	</style>
 </head>
 <body>
@@ -332,6 +364,13 @@
 					<li><small>06</small>Veille numérique</li>
 				</ul>
 			</section>
+			<section class="section" id="prestations">
+				<div class="section-heading">
+					<h2>Prestations</h2>
+					<p>Ces prestations sont lues dans data.json avec fetch().</p>
+				</div>
+				<section id="liste-cartes" class="cartes-grille"></section>
+			</section>
 		</main>
 
 		<footer>
@@ -339,5 +378,6 @@
 			<p>Étudiant en Médiamatique</p>
 		</footer>
 	</div>
+	<script src="js/app.js"></script>
 </body>
 </html>
