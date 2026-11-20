@@ -469,3 +469,13 @@ main {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Messages d'état de la liste de prestations (chargement, vide, erreur) */
+.etat-chargement,
+.etat-vide {
+  color: var(--color-text-muted);
+}
+
+.etat-erreur {
+  color: #b00020;
+}
