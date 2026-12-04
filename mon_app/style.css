@@ -462,12 +462,21 @@ main {
   }
 }
 
-/* Respect des personnes sensibles aux animations */
+/* Respect des personnes sensibles aux animations (semaine 13, WCAG 2.3.3) :
+   si « Réduire les animations » est activé dans le système, plus aucun mouvement */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  /* Pas de soulèvement au survol : la bordure bleue suffit comme retour */
+  .carte:hover,
+  .bouton:active,
+  .puce:active {
+    transform: none !important;
   }
 }
 
@@ -657,4 +666,99 @@ main {
 /* Les liens du menu (#contact…) ne cachent plus le titre sous l'en-tête collé en haut */
 main [id] {
   scroll-margin-top: 80px;
+}
+
+/* =========================================================
+   10. Semaine 13 : micro-interactions (150 à 300 ms, transform et opacity seulement)
+   ========================================================= */
+
+/* Micro-interaction 1 — survol des cartes : « je réagis à ta souris » */
+.carte {
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out, border-color 0.2s ease-out;
+}
+
+.carte:hover {
+  transform: translateY(-4px);
+  border-color: #c9dcf5;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Boutons, puces et champs : la couleur glisse au lieu de changer d'un coup */
+.bouton,
+.puce,
+.champ-recherche input,
+.formulaire input,
+.formulaire textarea {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease-out;
+}
+
+/* Micro-interaction 2 — fondu des cartes : la liste n'apparaît pas « en claquant »
+   après le fetch ni à chaque filtre (les cartes sont recréées, l'animation rejoue) */
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.carte-prestation,
+.cartes-grille > p {
+  animation: apparition 0.25s ease-out;
+}
+
+/* Micro-interaction 3 — retour au clic : « c'est pris en compte » */
+.bouton:active,
+.puce:active {
+  transform: scale(0.97);
+}
+
+.confirmation,
+.erreur {
+  animation: apparition 0.2s ease-out;
+}
+
+/* Bonus — skeleton : des cartes grises qui pulsent au lieu du mot « Chargement… » */
+@keyframes pulsation {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.cartes-grille > .squelette {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 14px;
+  text-align: left;
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-card);
+  grid-column: auto;
+  animation: pulsation 1.2s ease-in-out infinite;
+}
+
+.squelette span {
+  display: block;
+  height: 12px;
+  background-color: var(--color-bg-deep);
+  border-radius: 6px;
+}
+
+.squelette span:nth-child(1) { width: 40%; }
+.squelette span:nth-child(2) { width: 75%; height: 18px; }
+.squelette span:nth-child(3) { width: 95%; }
+.squelette span:nth-child(4) { width: 30%; height: 18px; }
+
+/* Texte lu par les lecteurs d'écran mais invisible à l'écran */
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

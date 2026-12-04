@@ -19,8 +19,10 @@ function normaliser(texte) {
 async function chargerPrestations() {
   if (!conteneur) return;
 
-  // État 1 : chargement
-  conteneur.innerHTML = "<p class='etat-chargement'>Chargement des prestations...</p>";
+  // État 1 : chargement. Semaine 13 (bonus) : 6 cartes grises qui pulsent (skeleton)
+  // au lieu du mot « Chargement… » ; le texte reste lu par les lecteurs d'écran.
+  const squelette = "<div class='squelette' aria-hidden='true'><span></span><span></span><span></span><span></span></div>";
+  conteneur.innerHTML = "<span class='etat-chargement visuellement-cache' role='status'>Chargement des prestations...</span>" + squelette.repeat(6);
 
   try {
     // Depuis mon_app/, le fichier est un dossier plus haut
