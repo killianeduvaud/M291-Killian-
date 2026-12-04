@@ -94,8 +94,10 @@ function afficherPrestations(liste) {
   }).join("");
 }
 
-// Événement input : se déclenche à chaque lettre tapée ou effacée
-champRecherche.addEventListener("input", appliquerFiltres);
+// Événement input : se déclenche à chaque lettre tapée ou effacée.
+// S12-AV1 : l'anti-rebond attend 300 ms après la dernière lettre avant de filtrer
+// (debounce vient de exercices/s12/debounce.js, chargé avant ce fichier).
+champRecherche.addEventListener("input", debounce(appliquerFiltres, 300));
 
 // Un seul écouteur pour tous les boutons de catégorie (délégation d'événement)
 zoneCategories.addEventListener("click", function (event) {
