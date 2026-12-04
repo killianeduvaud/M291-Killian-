@@ -48,40 +48,34 @@ Test réalisé le 09.10.2026 sur la maquette retenue, dans le navigateur, touche
 ## 3. Observations (à remplir PENDANT le test avec le camarade)
 
 **App testée :** Devisexpress — maquette retenue  
-**Testeur :** _(prénom du camarade)_  
+**Testeur :** Alexis Fabre  
 **Observateur :** Killian  
-**Date :** _(date du test)_  
+**Date :** non notée pendant le test  
 **Tâche donnée :** voir le scénario ci-dessus
 
 ### Test 5 secondes
 
-« C'est une appli pour… » (phrase exacte du testeur) :
+« C'est une appli pour… » : Alexis a tout de suite compris que c'est une appli **pour faire des devis** (réponse rapide ; phrase exacte non notée).
 
-Écart avec l'intention (« créer un devis à partir d'un catalogue de prestations ») :
+Écart avec l'intention (« créer un devis à partir d'un catalogue de prestations ») : aucun sur le but de l'app. L'idée de « catalogue de prestations » n'a pas été citée.
 
 ### Test de localisation
 
 Consigne 1 : « Montrez où vous tapoteriez pour n'afficher que les prestations de façade »  
-Le doigt est allé au bon contrôle : oui / non / à côté  
-Hésitation :  
-Dit à voix haute :  
-J'ai aidé : oui / non
+Détail non noté pendant le test.
 
 Consigne 2 : « Montrez où vous tapoteriez pour voir le devis en cours »  
-Le doigt est allé au bon contrôle : oui / non / à côté  
-Hésitation :  
-Dit à voix haute :  
-J'ai aidé : oui / non
+Détail non noté pendant le test.
 
 ### Parcours complet (wireframes)
 
-- Hésitations observées (regard perdu, clics à côté) :
-- Remarques spontanées à voix haute :
-- **Temps pour accomplir la tâche :** ___ min ___ s
+- Hésitations observées : sur l'accueil, Alexis a **hésité entre les deux boutons** : il ne savait pas s'il devait d'abord aller dans « Profils d'entreprise » (créer son entreprise) ou directement dans « Nouveau devis ». Il a finalement choisi **« Nouveau devis »**, le bon chemin.
+- Remarques spontanées à voix haute : non notées.
+- **Temps pour accomplir la tâche :** non chronométré.
 
 ## 4. Deux correctifs prioritaires (à déduire du test)
 
 | # | Friction observée | Avant | Après (prévu) |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | Hésitation entre « Nouveau devis » et « Profils d'entreprise » : les deux boutons semblent aussi importants | Deux grandes cartes de même taille côte à côte sur l'accueil | « Nouveau devis » reste seul en grand bouton bleu ; le profil devient un lien discret en dessous |
+| 2 | Alexis ne savait pas s'il fallait créer l'entreprise **avant** de faire un devis | Le texte du profil (« Vos coordonnées, logo, banque et devise ») ne dit pas quand le remplir | Texte du lien : « Configurer mon entreprise — une seule fois, vos devis la reprennent ensuite » |

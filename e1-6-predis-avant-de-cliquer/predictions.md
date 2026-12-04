@@ -37,6 +37,6 @@
     let c = a * b;
     console.log(c + a);
 
-- Prédiction de _(prénom du camarade)_ : _(à compléter en classe)_
+- Prédiction d'Alexis Fabre : « 105 » — juste aussi, il a repéré que `c + a` colle le nombre et le texte au lieu de les additionner.
 - Ma prédiction : « 105 ». `a * b` transforme le texte `"5"` en nombre, donc `c` vaut 10. Mais `c + a` colle 10 avec le texte `"5"`, comme dans la caisse du kiosque, au lieu d'additionner.
 - Ce qui s'est passé : la console affiche `105` — juste
