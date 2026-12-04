@@ -232,6 +232,7 @@ main {
 }
 
 .modeles h2,
+.contact h2,
 .etapes h2 {
   font-size: 1.5rem;
   line-height: 1.2;
@@ -478,4 +479,182 @@ main {
 
 .etat-erreur {
   color: #b00020;
+}
+
+/* Les messages d'état prennent toute la largeur de la grille */
+.cartes-grille > p {
+  grid-column: 1 / -1;
+  padding: var(--space-4);
+  text-align: center;
+  background-color: var(--color-surface);
+  border: 1.5px dashed var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+/* =========================================================
+   9. Semaine 12 : recherche, filtres et formulaire
+   ========================================================= */
+.filtres {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+/* Libellés de champs (recherche et formulaire) */
+.champ-recherche label,
+.formulaire label {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--color-label);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.champ-recherche input,
+.formulaire input,
+.formulaire textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px var(--space-3);
+  color: var(--color-text);
+  font: inherit;
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-btn);
+}
+
+.formulaire textarea {
+  resize: vertical;
+}
+
+/* Contour bien visible au clavier comme à la souris */
+.champ-recherche input:focus-visible,
+.formulaire input:focus-visible,
+.formulaire textarea:focus-visible,
+.puce:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Boutons de catégorie en « puces » ; la liste défile sur téléphone */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.puce {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-label);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.puce:hover {
+  border-color: var(--color-primary);
+}
+
+/* Filtre actif : fond bleu, texte blanc (contraste AA) */
+.puce[aria-pressed="true"] {
+  color: #ffffff;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.compteur {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* Cartes de prestation */
+.carte-prestation {
+  gap: var(--space-2);
+}
+
+.carte-categorie {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.badge {
+  padding: 2px var(--space-2);
+  color: #1b6b30;
+  font-size: 0.75rem;
+  letter-spacing: 0;
+  text-transform: none;
+  background-color: #e3f6e8;
+  border-radius: 999px;
+}
+
+.prix {
+  color: var(--color-text);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.prix span {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* Formulaire de demande de devis */
+.contact {
+  padding: var(--space-5) 0;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-grand);
+}
+
+.formulaire label:not(:first-child) {
+  margin-top: var(--space-3);
+}
+
+.formulaire [aria-invalid="true"] {
+  border-color: #b00020;
+}
+
+.erreur {
+  margin-top: var(--space-1);
+  color: #b00020;
+  font-size: 0.875rem;
+}
+
+.formulaire .bouton {
+  margin-top: var(--space-4);
+}
+
+.confirmation {
+  margin-top: var(--space-3);
+  padding: 12px var(--space-3);
+  color: #1b6b30;
+  font-weight: 600;
+  background-color: #e3f6e8;
+  border-radius: var(--radius-btn);
+}
+
+/* Les liens du menu (#contact…) ne cachent plus le titre sous l'en-tête collé en haut */
+main [id] {
+  scroll-margin-top: 80px;
 }

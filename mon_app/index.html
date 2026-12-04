@@ -23,8 +23,8 @@
       <span>Devis</span>
     </a>
     <nav class="nav" aria-label="Navigation principale">
-      <!-- La barre de recherche et les filtres viendront en semaine 12 -->
       <a href="#modeles">Modèles</a>
+      <a href="#contact">Devis</a>
       <a href="#etapes">Étapes</a>
     </nav>
   </header>
@@ -135,7 +135,39 @@
     <section class="modeles" id="prestations" aria-labelledby="titre-prestations">
       <h2 id="titre-prestations">Catalogue des prestations</h2>
       <p class="intro">Les prestations de votre catalogue, lues dans data.json avec fetch().</p>
+
+      <!-- Barre de filtres : recherche instantanée (input) + boutons de catégorie (click) -->
+      <div class="filtres">
+        <div class="champ-recherche">
+          <label for="recherche">Rechercher une prestation</label>
+          <input type="search" id="recherche" placeholder="Ex : façade, crépi, plafond…" autocomplete="off">
+        </div>
+        <!-- Les boutons sont créés en JavaScript à partir des catégories de data.json -->
+        <div class="categories" id="categories" role="group" aria-label="Filtrer par catégorie"></div>
+        <!-- aria-live : le lecteur d'écran annonce le nombre de résultats à chaque changement -->
+        <p class="compteur" id="compteur" aria-live="polite"></p>
+      </div>
+
       <div id="liste-cartes" class="cartes-grille"></div>
+    </section>
+
+    <!-- ============ DEMANDE DE DEVIS (formulaire réactif, sans rechargement) ============ -->
+    <section class="contact" id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Demander un devis</h2>
+      <p class="intro">Décrivez votre chantier en quelques mots, nous vous répondons sous 48 h.</p>
+      <!-- novalidate : on affiche nos propres messages d'erreur, plus clairs que ceux du navigateur -->
+      <form id="form-contact" class="formulaire" novalidate>
+        <label for="champ-nom">Votre nom</label>
+        <input id="champ-nom" type="text" autocomplete="name" required aria-describedby="erreur-nom">
+        <p class="erreur" id="erreur-nom" hidden>Indiquez votre nom.</p>
+
+        <label for="champ-message">Votre message</label>
+        <textarea id="champ-message" rows="4" required aria-describedby="erreur-message"></textarea>
+        <p class="erreur" id="erreur-message" hidden>Écrivez un message.</p>
+
+        <button type="submit" class="bouton">Envoyer</button>
+        <p class="confirmation" id="confirmation" role="status" hidden>Merci, votre message a bien été enregistré.</p>
+      </form>
     </section>
 
     <!-- ============ COMMENT ÇA MARCHE (c'est une vraie suite d'étapes, donc numérotée) ============ -->
