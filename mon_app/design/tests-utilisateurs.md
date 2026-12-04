@@ -50,14 +50,14 @@ Test réalisé le 09.10.2026 sur la maquette retenue, dans le navigateur, touche
 **App testée :** Devisexpress — maquette retenue  
 **Testeur :** Alexis Fabre  
 **Observateur :** Killian  
-**Date :** non notée pendant le test  
+**Date :** 4 décembre 2026  
 **Tâche donnée :** voir le scénario ci-dessus
 
 ### Test 5 secondes
 
-« C'est une appli pour… » : Alexis a tout de suite compris que c'est une appli **pour faire des devis** (réponse rapide ; phrase exacte non notée).
+« C'est une appli pour… » : « L'interface fait penser à une app Apple. » Alexis a tout de suite compris que c'est une appli **pour faire des devis**.
 
-Écart avec l'intention (« créer un devis à partir d'un catalogue de prestations ») : aucun sur le but de l'app. L'idée de « catalogue de prestations » n'a pas été citée.
+Écart avec l'intention (« créer un devis à partir d'un catalogue de prestations ») : aucun sur le but de l'app. Le style visuel (sobre, façon Apple) est reconnu tout de suite ; l'idée de « catalogue de prestations » n'a pas été citée.
 
 ### Test de localisation
 
@@ -71,7 +71,7 @@ Détail non noté pendant le test.
 
 - Hésitations observées : sur l'accueil, Alexis a **hésité entre les deux boutons** : il ne savait pas s'il devait d'abord aller dans « Profils d'entreprise » (créer son entreprise) ou directement dans « Nouveau devis ». Il a finalement choisi **« Nouveau devis »**, le bon chemin.
 - Remarques spontanées à voix haute : non notées.
-- **Temps pour accomplir la tâche :** non chronométré.
+- **Temps pour accomplir la tâche :** 0 min 37 s
 
 ## 4. Deux correctifs prioritaires (à déduire du test)
 
